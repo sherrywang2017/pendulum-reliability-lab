@@ -1,0 +1,2919 @@
+{
+  "seed": 20261209,
+  "quick": false,
+  "grid": {
+    "angles": 80,
+    "velocities": 81,
+    "actions": 17,
+    "speed_limit": 10.0,
+    "torque_limit": 3.0,
+    "dt": 0.06,
+    "discount": 0.99,
+    "tolerance": 0.0002,
+    "max_iterations": 1800
+  },
+  "mining": [
+    {
+      "name": "mine-000",
+      "plant": {
+        "mass": 0.8400483369508854,
+        "length": 0.49782764412954583,
+        "damping": 0.2342449962880881,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.0,
+        0.0
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20261209
+    },
+    {
+      "name": "mine-001",
+      "plant": {
+        "mass": 0.9248811623647268,
+        "length": 0.44892996598292834,
+        "damping": 0.29654196606561123,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.0,
+        0.0
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20261210
+    },
+    {
+      "name": "mine-002",
+      "plant": {
+        "mass": 0.9906197525154926,
+        "length": 0.6881245425442253,
+        "damping": 0.2101459864785086,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.0,
+        0.0
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20261211
+    },
+    {
+      "name": "mine-003",
+      "plant": {
+        "mass": 1.0082879989374187,
+        "length": 0.6650196325501667,
+        "damping": 0.2486250503362527,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.0,
+        0.0
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20261212
+    },
+    {
+      "name": "mine-004",
+      "plant": {
+        "mass": 0.7494233402004216,
+        "length": 0.7123506832680219,
+        "damping": 0.29457621643494314,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.0,
+        0.0
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20261213
+    },
+    {
+      "name": "mine-005",
+      "plant": {
+        "mass": 1.4854504466908962,
+        "length": 0.7311863189972699,
+        "damping": 0.22125586047547566,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.0,
+        0.0
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20261214
+    },
+    {
+      "name": "mine-006",
+      "plant": {
+        "mass": 0.6445932334135149,
+        "length": 0.38065989615485735,
+        "damping": 0.1400528571092418,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.0,
+        0.0
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20261215
+    },
+    {
+      "name": "mine-007",
+      "plant": {
+        "mass": 0.9368661516061779,
+        "length": 0.3291620019625487,
+        "damping": 0.03420311763102075,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.0,
+        0.0
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20261216
+    },
+    {
+      "name": "mine-008",
+      "plant": {
+        "mass": 0.8813346102633532,
+        "length": 0.5301356913437296,
+        "damping": 0.09908414353123772,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.0,
+        0.0
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20261217
+    },
+    {
+      "name": "mine-009",
+      "plant": {
+        "mass": 0.9934347567089874,
+        "length": 0.3468097314594016,
+        "damping": 0.0556462736088828,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.0,
+        0.0
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20261218
+    },
+    {
+      "name": "mine-010",
+      "plant": {
+        "mass": 0.8262182562855229,
+        "length": 0.3036175119930296,
+        "damping": 0.03601103150227631,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.0,
+        0.0
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20261219
+    },
+    {
+      "name": "mine-011",
+      "plant": {
+        "mass": 1.4340281820849867,
+        "length": 0.641228125259989,
+        "damping": 0.27634213588359235,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.0,
+        0.0
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20261220
+    },
+    {
+      "name": "mine-012",
+      "plant": {
+        "mass": 1.072772298681218,
+        "length": 0.706305480221969,
+        "damping": 0.2589095026373881,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.0,
+        0.0
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20261221
+    },
+    {
+      "name": "mine-013",
+      "plant": {
+        "mass": 0.9914739254860325,
+        "length": 0.35635005991581564,
+        "damping": 0.19742822983975003,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.0,
+        0.0
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20261222
+    },
+    {
+      "name": "mine-014",
+      "plant": {
+        "mass": 0.8503648789236251,
+        "length": 0.5436171530172308,
+        "damping": 0.03716262646839665,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.0,
+        0.0
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20261223
+    },
+    {
+      "name": "mine-015",
+      "plant": {
+        "mass": 1.3630782260175944,
+        "length": 0.3423324918236847,
+        "damping": 0.23392706758522666,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.0,
+        0.0
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20261224
+    },
+    {
+      "name": "mine-016",
+      "plant": {
+        "mass": 1.3537591077135356,
+        "length": 0.4378267816988308,
+        "damping": 0.19483018453687623,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.0,
+        0.0
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20261225
+    },
+    {
+      "name": "mine-017",
+      "plant": {
+        "mass": 0.9204349344776239,
+        "length": 0.576973868923824,
+        "damping": 0.1614850763651962,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.0,
+        0.0
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20261226
+    },
+    {
+      "name": "mine-018",
+      "plant": {
+        "mass": 1.0319911334240774,
+        "length": 0.5277422649717978,
+        "damping": 0.048486280189947585,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.0,
+        0.0
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20261227
+    },
+    {
+      "name": "mine-019",
+      "plant": {
+        "mass": 0.7833099796393306,
+        "length": 0.4893209350567481,
+        "damping": 0.26309802077278527,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.0,
+        0.0
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20261228
+    },
+    {
+      "name": "mine-020",
+      "plant": {
+        "mass": 1.209967648079408,
+        "length": 0.44187291862119715,
+        "damping": 0.19544855358818028,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.0,
+        0.0
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20261229
+    },
+    {
+      "name": "mine-021",
+      "plant": {
+        "mass": 1.5420005940726904,
+        "length": 0.4909489387909904,
+        "damping": 0.2749991090653182,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.0,
+        0.0
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20261230
+    },
+    {
+      "name": "mine-022",
+      "plant": {
+        "mass": 0.7956426306319029,
+        "length": 0.5623838346326566,
+        "damping": 0.21505912369608146,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.0,
+        0.0
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20261231
+    },
+    {
+      "name": "mine-023",
+      "plant": {
+        "mass": 1.6397870233281662,
+        "length": 0.5751388782078928,
+        "damping": 0.2752868808624122,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.0,
+        0.0
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20261232
+    },
+    {
+      "name": "mine-024",
+      "plant": {
+        "mass": 1.570795897723598,
+        "length": 0.5438360806059696,
+        "damping": 0.19911990475395452,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.0,
+        0.0
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20261233
+    },
+    {
+      "name": "mine-025",
+      "plant": {
+        "mass": 1.4252724937006067,
+        "length": 0.5282802046375642,
+        "damping": 0.2515187990340406,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.0,
+        0.0
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20261234
+    },
+    {
+      "name": "mine-026",
+      "plant": {
+        "mass": 0.9438785609822465,
+        "length": 0.3933663587216599,
+        "damping": 0.1513623445918995,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.0,
+        0.0
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20261235
+    },
+    {
+      "name": "mine-027",
+      "plant": {
+        "mass": 0.7216658775427592,
+        "length": 0.5921410915139126,
+        "damping": 0.15472431474349413,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.0,
+        0.0
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20261236
+    },
+    {
+      "name": "mine-028",
+      "plant": {
+        "mass": 1.4639762864989103,
+        "length": 0.5345522558949707,
+        "damping": 0.216178691363322,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.0,
+        0.0
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20261237
+    },
+    {
+      "name": "mine-029",
+      "plant": {
+        "mass": 1.1589239006374683,
+        "length": 0.5335593772494163,
+        "damping": 0.2157270948836409,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.0,
+        0.0
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20261238
+    },
+    {
+      "name": "mine-030",
+      "plant": {
+        "mass": 1.0388616904590204,
+        "length": 0.7469305458157643,
+        "damping": 0.10300668678872017,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.0,
+        0.0
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20261239
+    },
+    {
+      "name": "mine-031",
+      "plant": {
+        "mass": 1.0640415049171486,
+        "length": 0.628100348474306,
+        "damping": 0.23193059186439435,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.0,
+        0.0
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20261240
+    },
+    {
+      "name": "mine-032",
+      "plant": {
+        "mass": 0.7630543848504634,
+        "length": 0.467059702246684,
+        "damping": 0.11466451664897037,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.0,
+        0.0
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20261241
+    },
+    {
+      "name": "mine-033",
+      "plant": {
+        "mass": 0.7727037864503785,
+        "length": 0.6581432049108253,
+        "damping": 0.1971781377031307,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.0,
+        0.0
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20261242
+    },
+    {
+      "name": "mine-034",
+      "plant": {
+        "mass": 0.6370185475373418,
+        "length": 0.5461516250586884,
+        "damping": 0.21434785229614475,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.0,
+        0.0
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20261243
+    },
+    {
+      "name": "mine-035",
+      "plant": {
+        "mass": 0.6917172673863619,
+        "length": 0.5040789850806416,
+        "damping": 0.1662396487149774,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.0,
+        0.0
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20261244
+    },
+    {
+      "name": "mine-036",
+      "plant": {
+        "mass": 1.014912244860998,
+        "length": 0.36027941359730953,
+        "damping": 0.034335354557789986,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.0,
+        0.0
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20261245
+    },
+    {
+      "name": "mine-037",
+      "plant": {
+        "mass": 1.491276503379063,
+        "length": 0.6303449903190477,
+        "damping": 0.08684487549391087,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.0,
+        0.0
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20261246
+    },
+    {
+      "name": "mine-038",
+      "plant": {
+        "mass": 1.1602650405812533,
+        "length": 0.5522291773366427,
+        "damping": 0.05159670683522587,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.0,
+        0.0
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20261247
+    },
+    {
+      "name": "mine-039",
+      "plant": {
+        "mass": 0.6794880304184221,
+        "length": 0.6158807893999356,
+        "damping": 0.09529709535061498,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.0,
+        0.0
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20261248
+    },
+    {
+      "name": "mine-040",
+      "plant": {
+        "mass": 1.417989105973124,
+        "length": 0.35259772530292743,
+        "damping": 0.17465994239787377,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.0,
+        0.0
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20261249
+    },
+    {
+      "name": "mine-041",
+      "plant": {
+        "mass": 0.921289609526356,
+        "length": 0.6661737438692807,
+        "damping": 0.25696559276347364,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.0,
+        0.0
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20261250
+    },
+    {
+      "name": "mine-042",
+      "plant": {
+        "mass": 1.5751595465392711,
+        "length": 0.44700275469899564,
+        "damping": 0.22252157179214518,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.0,
+        0.0
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20261251
+    },
+    {
+      "name": "mine-043",
+      "plant": {
+        "mass": 0.9121227380521821,
+        "length": 0.7165113189170087,
+        "damping": 0.2809215924886911,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.0,
+        0.0
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20261252
+    },
+    {
+      "name": "mine-044",
+      "plant": {
+        "mass": 1.404170427197112,
+        "length": 0.48719687375454623,
+        "damping": 0.27072379982396866,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.0,
+        0.0
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20261253
+    },
+    {
+      "name": "mine-045",
+      "plant": {
+        "mass": 1.2109913477471528,
+        "length": 0.7106731651528677,
+        "damping": 0.2714603973475972,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.0,
+        0.0
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20261254
+    },
+    {
+      "name": "mine-046",
+      "plant": {
+        "mass": 0.7257006191349217,
+        "length": 0.3826265754572395,
+        "damping": 0.21311976626633355,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.0,
+        0.0
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20261255
+    },
+    {
+      "name": "mine-047",
+      "plant": {
+        "mass": 0.5877557151436406,
+        "length": 0.3676473686507382,
+        "damping": 0.06409818529798622,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.0,
+        0.0
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20261256
+    }
+  ],
+  "holdout": [
+    {
+      "name": "holdout-000",
+      "plant": {
+        "mass": 0.6854227648328877,
+        "length": 0.6653701984937812,
+        "damping": 0.1705471157576508,
+        "gravity": 9.81
+      },
+      "initial": [
+        1.4786997884254616,
+        -2.578962523433848
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262209
+    },
+    {
+      "name": "holdout-001",
+      "plant": {
+        "mass": 1.4510904305577217,
+        "length": 0.6303207272730205,
+        "damping": 0.21797861050303732,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.6333012553082664,
+        -1.793220421212159
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262210
+    },
+    {
+      "name": "holdout-002",
+      "plant": {
+        "mass": 1.5158232711735953,
+        "length": 0.6821780875883519,
+        "damping": 0.22061874711481738,
+        "gravity": 9.81
+      },
+      "initial": [
+        2.6328354488311136,
+        -0.1005631789455137
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262211
+    },
+    {
+      "name": "holdout-003",
+      "plant": {
+        "mass": 1.1395967437822976,
+        "length": 0.6008033754716282,
+        "damping": 0.10239493581679757,
+        "gravity": 9.81
+      },
+      "initial": [
+        -2.540493034584333,
+        1.2854123070154744
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262212
+    },
+    {
+      "name": "holdout-004",
+      "plant": {
+        "mass": 1.6306719514834676,
+        "length": 0.5020137634715988,
+        "damping": 0.24955527285534343,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.37566080713037664,
+        -2.2901795701587737
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262213
+    },
+    {
+      "name": "holdout-005",
+      "plant": {
+        "mass": 1.3100128940132842,
+        "length": 0.6517772112663335,
+        "damping": 0.17589705297266803,
+        "gravity": 9.81
+      },
+      "initial": [
+        -0.8872924647116882,
+        1.5391858088161374
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262214
+    },
+    {
+      "name": "holdout-006",
+      "plant": {
+        "mass": 0.7469025628432157,
+        "length": 0.7174299958117774,
+        "damping": 0.1381696393718972,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.07500691072989119,
+        2.281767995739113
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262215
+    },
+    {
+      "name": "holdout-007",
+      "plant": {
+        "mass": 0.590453974310451,
+        "length": 0.4113870425171646,
+        "damping": 0.29591214541756095,
+        "gravity": 9.81
+      },
+      "initial": [
+        -2.098682092595353,
+        -1.126978704196998
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262216
+    },
+    {
+      "name": "holdout-008",
+      "plant": {
+        "mass": 0.6598302311424591,
+        "length": 0.5442691350551198,
+        "damping": 0.24768829683650728,
+        "gravity": 9.81
+      },
+      "initial": [
+        1.804933573470894,
+        -1.441091445019142
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262217
+    },
+    {
+      "name": "holdout-009",
+      "plant": {
+        "mass": 1.2128887936931787,
+        "length": 0.5593959848225323,
+        "damping": 0.13111025509788043,
+        "gravity": 9.81
+      },
+      "initial": [
+        -1.2646596106861154,
+        -1.265182579249226
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262218
+    },
+    {
+      "name": "holdout-010",
+      "plant": {
+        "mass": 1.4053387174720244,
+        "length": 0.37832651073025336,
+        "damping": 0.13401101807205637,
+        "gravity": 9.81
+      },
+      "initial": [
+        1.7532449891475794,
+        1.9393965177384596
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262219
+    },
+    {
+      "name": "holdout-011",
+      "plant": {
+        "mass": 0.6788729187436805,
+        "length": 0.5600570165651967,
+        "damping": 0.2560244082739447,
+        "gravity": 9.81
+      },
+      "initial": [
+        -2.289489449424538,
+        1.08958209518957
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262220
+    },
+    {
+      "name": "holdout-012",
+      "plant": {
+        "mass": 1.3816810686071774,
+        "length": 0.6627126146290412,
+        "damping": 0.22438520725815045,
+        "gravity": 9.81
+      },
+      "initial": [
+        1.059975833764125,
+        -0.1504036093956671
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262221
+    },
+    {
+      "name": "holdout-013",
+      "plant": {
+        "mass": 1.6203199026477266,
+        "length": 0.6815906852576583,
+        "damping": 0.06921113594064862,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.927083165029094,
+        1.1407708408764536
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262222
+    },
+    {
+      "name": "holdout-014",
+      "plant": {
+        "mass": 0.8657523396845268,
+        "length": 0.3636870073010649,
+        "damping": 0.14162732602968625,
+        "gravity": 9.81
+      },
+      "initial": [
+        -1.3760557762975236,
+        -2.3056298606591
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262223
+    },
+    {
+      "name": "holdout-015",
+      "plant": {
+        "mass": 1.6374730487072753,
+        "length": 0.6234988662760611,
+        "damping": 0.16517200257579154,
+        "gravity": 9.81
+      },
+      "initial": [
+        -1.1281452578148183,
+        2.498327371273377
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262224
+    },
+    {
+      "name": "holdout-016",
+      "plant": {
+        "mass": 1.4174116899445464,
+        "length": 0.33779546956439627,
+        "damping": 0.25740413969898646,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.47200126821552546,
+        -0.9367475444010678
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262225
+    },
+    {
+      "name": "holdout-017",
+      "plant": {
+        "mass": 1.3644484153346048,
+        "length": 0.3477370832748956,
+        "damping": 0.1953039485279751,
+        "gravity": 9.81
+      },
+      "initial": [
+        -2.8052699778651626,
+        -0.761958051812325
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262226
+    },
+    {
+      "name": "holdout-018",
+      "plant": {
+        "mass": 0.6804456698195741,
+        "length": 0.46980469304446515,
+        "damping": 0.09830684521944914,
+        "gravity": 9.81
+      },
+      "initial": [
+        -2.125192545623517,
+        -0.5744031028636813
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262227
+    },
+    {
+      "name": "holdout-019",
+      "plant": {
+        "mass": 1.263262279087916,
+        "length": 0.3410460308717997,
+        "damping": 0.0939214110828737,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.6034097258812197,
+        -1.2080889813989686
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262228
+    },
+    {
+      "name": "holdout-020",
+      "plant": {
+        "mass": 1.4398180611405973,
+        "length": 0.5376030166691043,
+        "damping": 0.10396705304150528,
+        "gravity": 9.81
+      },
+      "initial": [
+        -0.04101335774291215,
+        2.1828878638076947
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262229
+    },
+    {
+      "name": "holdout-021",
+      "plant": {
+        "mass": 0.8313338264640012,
+        "length": 0.3395891533928662,
+        "damping": 0.19158010568155973,
+        "gravity": 9.81
+      },
+      "initial": [
+        1.0253046662881422,
+        -2.268246731020075
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262230
+    },
+    {
+      "name": "holdout-022",
+      "plant": {
+        "mass": 0.648727879314112,
+        "length": 0.5850576048069323,
+        "damping": 0.1172348585165276,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.3255393744711723,
+        1.0403480026659295
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262231
+    },
+    {
+      "name": "holdout-023",
+      "plant": {
+        "mass": 1.445373846045348,
+        "length": 0.7477602825268599,
+        "damping": 0.11399110410434654,
+        "gravity": 9.81
+      },
+      "initial": [
+        3.138377082056672,
+        1.215138273115528
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262232
+    },
+    {
+      "name": "holdout-024",
+      "plant": {
+        "mass": 1.4265189100875535,
+        "length": 0.4093350249403881,
+        "damping": 0.08999975610141936,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.9511838719812937,
+        -0.415637144150625
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262233
+    },
+    {
+      "name": "holdout-025",
+      "plant": {
+        "mass": 0.5862238711973178,
+        "length": 0.34894004649021687,
+        "damping": 0.043329103988896944,
+        "gravity": 9.81
+      },
+      "initial": [
+        -2.191836477257954,
+        -2.551284201362882
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262234
+    },
+    {
+      "name": "holdout-026",
+      "plant": {
+        "mass": 1.3900296151320752,
+        "length": 0.4976198554826593,
+        "damping": 0.14098273895765068,
+        "gravity": 9.81
+      },
+      "initial": [
+        2.4773751170712703,
+        2.7179341282517413
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262235
+    },
+    {
+      "name": "holdout-027",
+      "plant": {
+        "mass": 1.0862861327824826,
+        "length": 0.6471662096507493,
+        "damping": 0.05702771168258289,
+        "gravity": 9.81
+      },
+      "initial": [
+        -1.3186340519092667,
+        -2.795791836310989
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262236
+    },
+    {
+      "name": "holdout-028",
+      "plant": {
+        "mass": 0.8900568903519916,
+        "length": 0.3646288323768701,
+        "damping": 0.2773050493586272,
+        "gravity": 9.81
+      },
+      "initial": [
+        2.025046515024532,
+        -1.1630352523823884
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262237
+    },
+    {
+      "name": "holdout-029",
+      "plant": {
+        "mass": 0.6008418111628606,
+        "length": 0.7069918132749544,
+        "damping": 0.1316908219485149,
+        "gravity": 9.81
+      },
+      "initial": [
+        -0.45902041332358934,
+        -2.4449683381924268
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262238
+    },
+    {
+      "name": "holdout-030",
+      "plant": {
+        "mass": 0.7710039527628882,
+        "length": 0.5090888677694964,
+        "damping": 0.20746110144570748,
+        "gravity": 9.81
+      },
+      "initial": [
+        -0.5337434630518194,
+        1.222315853009384
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262239
+    },
+    {
+      "name": "holdout-031",
+      "plant": {
+        "mass": 1.1560602403401121,
+        "length": 0.6465453517572655,
+        "damping": 0.10431718772323322,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.37589463904817455,
+        -2.256529916617923
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262240
+    },
+    {
+      "name": "holdout-032",
+      "plant": {
+        "mass": 1.380195001139501,
+        "length": 0.6450594025870737,
+        "damping": 0.2732093714239861,
+        "gravity": 9.81
+      },
+      "initial": [
+        -2.609258345105454,
+        -1.2119059948428812
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262241
+    },
+    {
+      "name": "holdout-033",
+      "plant": {
+        "mass": 0.6660585284336747,
+        "length": 0.4158393837294499,
+        "damping": 0.17855344891437522,
+        "gravity": 9.81
+      },
+      "initial": [
+        1.214089780075346,
+        0.4388081966176016
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262242
+    },
+    {
+      "name": "holdout-034",
+      "plant": {
+        "mass": 0.7380910232364787,
+        "length": 0.49427603136596465,
+        "damping": 0.034011580561708755,
+        "gravity": 9.81
+      },
+      "initial": [
+        -1.0861593867553516,
+        0.13505637955037608
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262243
+    },
+    {
+      "name": "holdout-035",
+      "plant": {
+        "mass": 0.8148227910597885,
+        "length": 0.31546801657873874,
+        "damping": 0.1776707067029289,
+        "gravity": 9.81
+      },
+      "initial": [
+        -3.0006202673740363,
+        0.39892249938082713
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262244
+    },
+    {
+      "name": "holdout-036",
+      "plant": {
+        "mass": 0.6743488542194477,
+        "length": 0.4593709583797012,
+        "damping": 0.2931156927258334,
+        "gravity": 9.81
+      },
+      "initial": [
+        2.830946321967577,
+        -2.4780817152457066
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262245
+    },
+    {
+      "name": "holdout-037",
+      "plant": {
+        "mass": 1.5132286834928388,
+        "length": 0.4082734630102567,
+        "damping": 0.16339592282568322,
+        "gravity": 9.81
+      },
+      "initial": [
+        3.0515529540713446,
+        -1.3715516723934549
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262246
+    },
+    {
+      "name": "holdout-038",
+      "plant": {
+        "mass": 1.0227181368543778,
+        "length": 0.43484290622811916,
+        "damping": 0.28282214190814725,
+        "gravity": 9.81
+      },
+      "initial": [
+        2.077924257908788,
+        -1.0376633926262566
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262247
+    },
+    {
+      "name": "holdout-039",
+      "plant": {
+        "mass": 0.839267545590212,
+        "length": 0.598834490042985,
+        "damping": 0.17301396318931458,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.7217092572121526,
+        2.277170649541217
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262248
+    },
+    {
+      "name": "holdout-040",
+      "plant": {
+        "mass": 1.2710990877894854,
+        "length": 0.7264074184363385,
+        "damping": 0.08355223025284297,
+        "gravity": 9.81
+      },
+      "initial": [
+        1.5240440077528747,
+        -1.2420828711045244
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262249
+    },
+    {
+      "name": "holdout-041",
+      "plant": {
+        "mass": 0.6943918661792674,
+        "length": 0.6807337088532606,
+        "damping": 0.14583889311975515,
+        "gravity": 9.81
+      },
+      "initial": [
+        2.6863480623297598,
+        0.31293914303115145
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262250
+    },
+    {
+      "name": "holdout-042",
+      "plant": {
+        "mass": 1.126756897263071,
+        "length": 0.5605795583833275,
+        "damping": 0.1346819415072293,
+        "gravity": 9.81
+      },
+      "initial": [
+        -2.4868065472435847,
+        0.954249061052963
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262251
+    },
+    {
+      "name": "holdout-043",
+      "plant": {
+        "mass": 0.8319923776997109,
+        "length": 0.5502430291574589,
+        "damping": 0.078727299202933,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.7852328319540147,
+        0.9736262964959304
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262252
+    },
+    {
+      "name": "holdout-044",
+      "plant": {
+        "mass": 1.5186450172953847,
+        "length": 0.6670416225079177,
+        "damping": 0.16952448670276854,
+        "gravity": 9.81
+      },
+      "initial": [
+        1.6474124726864954,
+        1.1839090038212658
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262253
+    },
+    {
+      "name": "holdout-045",
+      "plant": {
+        "mass": 0.8480295175380832,
+        "length": 0.38299863383018873,
+        "damping": 0.24412724663174198,
+        "gravity": 9.81
+      },
+      "initial": [
+        2.609699449095362,
+        0.6697927243604274
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262254
+    },
+    {
+      "name": "holdout-046",
+      "plant": {
+        "mass": 1.4012357585709356,
+        "length": 0.6912860171861663,
+        "damping": 0.12151472332273897,
+        "gravity": 9.81
+      },
+      "initial": [
+        2.9581295425687912,
+        0.4826879488503284
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262255
+    },
+    {
+      "name": "holdout-047",
+      "plant": {
+        "mass": 0.9739494087485303,
+        "length": 0.6578167453965782,
+        "damping": 0.2985158179684825,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.22427918945284908,
+        1.7061569675829205
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262256
+    },
+    {
+      "name": "holdout-048",
+      "plant": {
+        "mass": 1.1406119715392178,
+        "length": 0.5233695926386599,
+        "damping": 0.2852519638828733,
+        "gravity": 9.81
+      },
+      "initial": [
+        -2.276392405653599,
+        -1.6385024427089658
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262257
+    },
+    {
+      "name": "holdout-049",
+      "plant": {
+        "mass": 1.1405922259808179,
+        "length": 0.45996302931527455,
+        "damping": 0.28201065927104096,
+        "gravity": 9.81
+      },
+      "initial": [
+        1.1875347457856318,
+        -1.094162885712572
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262258
+    },
+    {
+      "name": "holdout-050",
+      "plant": {
+        "mass": 1.1793972907919463,
+        "length": 0.5079314472101631,
+        "damping": 0.11144532676867697,
+        "gravity": 9.81
+      },
+      "initial": [
+        -1.8616365915331745,
+        -1.3603107345821959
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262259
+    },
+    {
+      "name": "holdout-051",
+      "plant": {
+        "mass": 0.9061272271456866,
+        "length": 0.4102012988657004,
+        "damping": 0.20323784077752746,
+        "gravity": 9.81
+      },
+      "initial": [
+        1.7912376560109546,
+        2.43407349602722
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262260
+    },
+    {
+      "name": "holdout-052",
+      "plant": {
+        "mass": 1.5418736661235428,
+        "length": 0.6846335157801684,
+        "damping": 0.24863050860981611,
+        "gravity": 9.81
+      },
+      "initial": [
+        2.5529727050249518,
+        2.968890316396327
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262261
+    },
+    {
+      "name": "holdout-053",
+      "plant": {
+        "mass": 1.5688380737522916,
+        "length": 0.6069165257883016,
+        "damping": 0.12401593949905672,
+        "gravity": 9.81
+      },
+      "initial": [
+        -0.6518033371374155,
+        -2.8790206356782537
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262262
+    },
+    {
+      "name": "holdout-054",
+      "plant": {
+        "mass": 1.5215114222905048,
+        "length": 0.6232407628159924,
+        "damping": 0.0793801741611392,
+        "gravity": 9.81
+      },
+      "initial": [
+        -2.932098623316736,
+        2.1156054746518613
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262263
+    },
+    {
+      "name": "holdout-055",
+      "plant": {
+        "mass": 1.1177677022993222,
+        "length": 0.37730133940769756,
+        "damping": 0.15557670246912186,
+        "gravity": 9.81
+      },
+      "initial": [
+        -1.3519375338126325,
+        2.63339853908884
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262264
+    },
+    {
+      "name": "holdout-056",
+      "plant": {
+        "mass": 0.586052209179397,
+        "length": 0.5768639697428473,
+        "damping": 0.183484252049645,
+        "gravity": 9.81
+      },
+      "initial": [
+        -1.9980118677176053,
+        -0.4829248619926214
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262265
+    },
+    {
+      "name": "holdout-057",
+      "plant": {
+        "mass": 1.5094375425986442,
+        "length": 0.41662977448479815,
+        "damping": 0.05530007674234937,
+        "gravity": 9.81
+      },
+      "initial": [
+        -0.30577195167010496,
+        1.521286847579229
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262266
+    },
+    {
+      "name": "holdout-058",
+      "plant": {
+        "mass": 0.6937823468843725,
+        "length": 0.4414691352185032,
+        "damping": 0.2653520090793343,
+        "gravity": 9.81
+      },
+      "initial": [
+        -1.883341608578365,
+        1.983972311121323
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262267
+    },
+    {
+      "name": "holdout-059",
+      "plant": {
+        "mass": 1.242254453352217,
+        "length": 0.44572512244707135,
+        "damping": 0.048464328915740595,
+        "gravity": 9.81
+      },
+      "initial": [
+        -1.9125816730801313,
+        1.0878780499321827
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262268
+    },
+    {
+      "name": "holdout-060",
+      "plant": {
+        "mass": 1.5458065033712984,
+        "length": 0.7411937923188585,
+        "damping": 0.11222002701451507,
+        "gravity": 9.81
+      },
+      "initial": [
+        -0.7961555353894609,
+        -0.21977771106715682
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262269
+    },
+    {
+      "name": "holdout-061",
+      "plant": {
+        "mass": 0.847822967640232,
+        "length": 0.49389984581955304,
+        "damping": 0.18710358969011578,
+        "gravity": 9.81
+      },
+      "initial": [
+        -1.1268116069698948,
+        1.7363673671083095
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262270
+    },
+    {
+      "name": "holdout-062",
+      "plant": {
+        "mass": 0.9129645170972414,
+        "length": 0.42522188779890063,
+        "damping": 0.061702636669725267,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.1742498532528689,
+        -0.10893148930051844
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262271
+    },
+    {
+      "name": "holdout-063",
+      "plant": {
+        "mass": 1.5874548390581633,
+        "length": 0.312883928158479,
+        "damping": 0.1801445650349861,
+        "gravity": 9.81
+      },
+      "initial": [
+        -1.43277004029625,
+        -1.289697407963136
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262272
+    },
+    {
+      "name": "holdout-064",
+      "plant": {
+        "mass": 0.7281162139601289,
+        "length": 0.6038165484479326,
+        "damping": 0.23589254067963658,
+        "gravity": 9.81
+      },
+      "initial": [
+        -0.37812090335260473,
+        2.724943719864762
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262273
+    },
+    {
+      "name": "holdout-065",
+      "plant": {
+        "mass": 0.9350280699830333,
+        "length": 0.393001740745415,
+        "damping": 0.2748980092583625,
+        "gravity": 9.81
+      },
+      "initial": [
+        1.0285367264787348,
+        0.32953009607651573
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262274
+    },
+    {
+      "name": "holdout-066",
+      "plant": {
+        "mass": 1.5635993050478854,
+        "length": 0.3512461634102841,
+        "damping": 0.16203188944716118,
+        "gravity": 9.81
+      },
+      "initial": [
+        -1.9606017191150977,
+        0.8508376636148705
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262275
+    },
+    {
+      "name": "holdout-067",
+      "plant": {
+        "mass": 1.5822377287806315,
+        "length": 0.5075188514006335,
+        "damping": 0.2696828571526393,
+        "gravity": 9.81
+      },
+      "initial": [
+        -0.1903891656481007,
+        1.1574244565937066
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262276
+    },
+    {
+      "name": "holdout-068",
+      "plant": {
+        "mass": 1.3967927249668768,
+        "length": 0.6925819644549829,
+        "damping": 0.1661972821563452,
+        "gravity": 9.81
+      },
+      "initial": [
+        2.0079151615053314,
+        2.22996630389334
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262277
+    },
+    {
+      "name": "holdout-069",
+      "plant": {
+        "mass": 0.9753727295876303,
+        "length": 0.6902587109643261,
+        "damping": 0.2630633992961587,
+        "gravity": 9.81
+      },
+      "initial": [
+        -0.48835511619745775,
+        2.253594221703038
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262278
+    },
+    {
+      "name": "holdout-070",
+      "plant": {
+        "mass": 1.524684127884048,
+        "length": 0.328710733503378,
+        "damping": 0.11893285957381333,
+        "gravity": 9.81
+      },
+      "initial": [
+        -2.6861613824248236,
+        -0.08291204543179109
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262279
+    },
+    {
+      "name": "holdout-071",
+      "plant": {
+        "mass": 0.932696865807886,
+        "length": 0.3861612069620322,
+        "damping": 0.16396408724799336,
+        "gravity": 9.81
+      },
+      "initial": [
+        -1.490514323893081,
+        2.5233792904534234
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262280
+    },
+    {
+      "name": "holdout-072",
+      "plant": {
+        "mass": 0.8167795685151171,
+        "length": 0.4312041447505135,
+        "damping": 0.1978779648916395,
+        "gravity": 9.81
+      },
+      "initial": [
+        -1.1324297731203998,
+        2.51451954292843
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262281
+    },
+    {
+      "name": "holdout-073",
+      "plant": {
+        "mass": 1.047653403354942,
+        "length": 0.7417197772267612,
+        "damping": 0.19426299425051918,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.9820923063732714,
+        0.322269457853821
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262282
+    },
+    {
+      "name": "holdout-074",
+      "plant": {
+        "mass": 1.1261978348912502,
+        "length": 0.4305669717427789,
+        "damping": 0.26581685074765093,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.13417555732172248,
+        2.0321353324740343
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262283
+    },
+    {
+      "name": "holdout-075",
+      "plant": {
+        "mass": 1.5993231977685247,
+        "length": 0.5383919108939234,
+        "damping": 0.22967436753919268,
+        "gravity": 9.81
+      },
+      "initial": [
+        2.945470744678124,
+        -0.7400542104155123
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262284
+    },
+    {
+      "name": "holdout-076",
+      "plant": {
+        "mass": 0.6350428717403943,
+        "length": 0.7028667156104952,
+        "damping": 0.19899855919810988,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.5918116727914589,
+        -1.5767639640764277
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262285
+    },
+    {
+      "name": "holdout-077",
+      "plant": {
+        "mass": 0.8007541671873655,
+        "length": 0.6706801248125631,
+        "damping": 0.2999087566225932,
+        "gravity": 9.81
+      },
+      "initial": [
+        -1.7769760069153013,
+        2.1159020090943725
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262286
+    },
+    {
+      "name": "holdout-078",
+      "plant": {
+        "mass": 0.9937537279846713,
+        "length": 0.5623992313708164,
+        "damping": 0.16010710242425238,
+        "gravity": 9.81
+      },
+      "initial": [
+        2.1770621258273017,
+        -1.7513002727947324
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262287
+    },
+    {
+      "name": "holdout-079",
+      "plant": {
+        "mass": 1.3213590057486533,
+        "length": 0.5945378901419742,
+        "damping": 0.030950247326949527,
+        "gravity": 9.81
+      },
+      "initial": [
+        -1.982685143676839,
+        0.7783748490961866
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262288
+    }
+  ],
+  "operational": [
+    {
+      "name": "nominal",
+      "plant": {
+        "mass": 1.0,
+        "length": 0.5,
+        "damping": 0.1,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.0,
+        0.0
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 0
+    },
+    {
+      "name": "delay-20ms",
+      "plant": {
+        "mass": 1.0,
+        "length": 0.5,
+        "damping": 0.1,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.0,
+        0.0
+      ],
+      "delay_steps": 1,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 0
+    },
+    {
+      "name": "delay-40ms",
+      "plant": {
+        "mass": 1.0,
+        "length": 0.5,
+        "damping": 0.1,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.0,
+        0.0
+      ],
+      "delay_steps": 2,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 0
+    },
+    {
+      "name": "delay-80ms",
+      "plant": {
+        "mass": 1.0,
+        "length": 0.5,
+        "damping": 0.1,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.0,
+        0.0
+      ],
+      "delay_steps": 4,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 0
+    },
+    {
+      "name": "delay-120ms",
+      "plant": {
+        "mass": 1.0,
+        "length": 0.5,
+        "damping": 0.1,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.0,
+        0.0
+      ],
+      "delay_steps": 6,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 0
+    },
+    {
+      "name": "sensor-noise",
+      "plant": {
+        "mass": 1.0,
+        "length": 0.5,
+        "damping": 0.1,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.0,
+        0.0
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.02,
+      "noise_omega": 0.08,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 120
+    },
+    {
+      "name": "push",
+      "plant": {
+        "mass": 1.0,
+        "length": 0.5,
+        "damping": 0.1,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.0,
+        0.0
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 3.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 0
+    },
+    {
+      "name": "weak-actuator",
+      "plant": {
+        "mass": 1.0,
+        "length": 0.5,
+        "damping": 0.1,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.0,
+        0.0
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 0.65,
+      "seed": 0
+    },
+    {
+      "name": "combined",
+      "plant": {
+        "mass": 1.3,
+        "length": 0.6,
+        "damping": 0.18,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.0,
+        0.0
+      ],
+      "delay_steps": 2,
+      "noise_theta": 0.02,
+      "noise_omega": 0.08,
+      "pulse_torque": 2.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 121
+    },
+    {
+      "name": "outside-speed-grid",
+      "plant": {
+        "mass": 1.0,
+        "length": 0.5,
+        "damping": 0.1,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.0,
+        11.0
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 0
+    }
+  ]
+}

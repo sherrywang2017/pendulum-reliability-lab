@@ -1,0 +1,330 @@
+{
+  "environment": {
+    "python": "3.13.15",
+    "numpy": "2.5.4",
+    "platform": "Windows",
+    "machine": "AMD64"
+  },
+  "seed": 20261209,
+  "quick": false,
+  "dt_s": 0.02,
+  "integration_substeps": 4,
+  "duration_s": 10.0,
+  "training": {
+    "nominal_vi": {
+      "iterations": 83,
+      "converged": true,
+      "bellman_residual": 0.0001341894750339634,
+      "seconds": 0.3910621000031824,
+      "value_error_bound_discrete_operator": 0.013418947503396327
+    },
+    "mined_robust_vi": {
+      "iterations": 161,
+      "converged": true,
+      "bellman_residual": 0.00015780306037527225,
+      "seconds": 1.8234108000033302,
+      "value_error_bound_discrete_operator": 0.01578030603752721
+    },
+    "fixed_robust_vi": {
+      "iterations": 988,
+      "converged": true,
+      "bellman_residual": 0.00019762312547300098,
+      "seconds": 9.089831400000548,
+      "value_error_bound_discrete_operator": 0.01976231254730008
+    },
+    "min_time_vi": {
+      "iterations": 142,
+      "converged": true,
+      "bellman_residual": 0.0001608305397975407,
+      "seconds": 0.7309745999955339,
+      "value_error_bound_discrete_operator": 0.016083053979754056
+    }
+  },
+  "holdout": {
+    "energy_lqr": {
+      "n": 80,
+      "successes": 63,
+      "success_rate": 0.7875,
+      "wilson_95": [
+        0.6857763938182242,
+        0.8628772578296451
+      ],
+      "median_settling_success_only_s": 1.6,
+      "mean_cost_all": 163.53346195859936,
+      "mean_effort_all": 12.85436252056353,
+      "mean_torque_variation_all": 33.684720431158205,
+      "mean_terminal_rms_all": 0.3066214521938589
+    },
+    "nominal_vi": {
+      "n": 80,
+      "successes": 76,
+      "success_rate": 0.95,
+      "wilson_95": [
+        0.878375474489178,
+        0.9803867628727044
+      ],
+      "median_settling_success_only_s": 1.56,
+      "mean_cost_all": 95.86517580520857,
+      "mean_effort_all": 11.831835303712849,
+      "mean_torque_variation_all": 34.34862307457904,
+      "mean_terminal_rms_all": 0.07966665796970371
+    },
+    "fixed_robust_vi": {
+      "n": 80,
+      "successes": 71,
+      "success_rate": 0.8875,
+      "wilson_95": [
+        0.7998158913432244,
+        0.9396738130517298
+      ],
+      "median_settling_success_only_s": 1.76,
+      "mean_cost_all": 101.28802149506085,
+      "mean_effort_all": 18.30406315880071,
+      "mean_torque_variation_all": 12.210893724149594,
+      "mean_terminal_rms_all": 0.18306118185337178
+    },
+    "mined_robust_vi": {
+      "n": 80,
+      "successes": 80,
+      "success_rate": 1.0,
+      "wilson_95": [
+        0.954180263735425,
+        1.0
+      ],
+      "median_settling_success_only_s": 1.4000000000000001,
+      "mean_cost_all": 64.35584554292393,
+      "mean_effort_all": 8.630453880445376,
+      "mean_torque_variation_all": 13.817062440063864,
+      "mean_terminal_rms_all": 2.3577040171373735e-06
+    },
+    "min_time_vi": {
+      "n": 80,
+      "successes": 63,
+      "success_rate": 0.7875,
+      "wilson_95": [
+        0.6857763938182242,
+        0.8628772578296451
+      ],
+      "median_settling_success_only_s": 1.04,
+      "mean_cost_all": 214.9211496444986,
+      "mean_effort_all": 22.283636445364984,
+      "mean_torque_variation_all": 84.43471607726296,
+      "mean_terminal_rms_all": 0.34850469515923255
+    }
+  },
+  "paired": {
+    "first": "nominal_vi",
+    "second": "mined_robust_vi",
+    "delta_success_rate": 0.05,
+    "paired_bootstrap_95": [
+      0.0125,
+      0.1
+    ],
+    "rescued": 4,
+    "regressed": 0,
+    "mcnemar_exact_two_sided_p": 0.125
+  },
+  "operational": {
+    "energy_lqr": {
+      "n": 10,
+      "successes": 8,
+      "success_rate": 0.8,
+      "wilson_95": [
+        0.49015684672072335,
+        0.9433190520193067
+      ],
+      "median_settling_success_only_s": 2.16,
+      "mean_cost_all": 129.98417722057445,
+      "mean_effort_all": 22.466210158147852,
+      "mean_torque_variation_all": 101.14338428871854,
+      "mean_terminal_rms_all": 0.015664948586379478
+    },
+    "nominal_vi": {
+      "n": 10,
+      "successes": 8,
+      "success_rate": 0.8,
+      "wilson_95": [
+        0.49015684672072335,
+        0.9433190520193067
+      ],
+      "median_settling_success_only_s": 1.96,
+      "mean_cost_all": 119.06257715092462,
+      "mean_effort_all": 20.91203500652104,
+      "mean_torque_variation_all": 96.20622194325674,
+      "mean_terminal_rms_all": 0.015263479342541863
+    },
+    "fixed_robust_vi": {
+      "n": 10,
+      "successes": 7,
+      "success_rate": 0.7,
+      "wilson_95": [
+        0.39677321997956516,
+        0.892210712513788
+      ],
+      "median_settling_success_only_s": 2.38,
+      "mean_cost_all": 147.56943650481077,
+      "mean_effort_all": 26.12970936496557,
+      "mean_torque_variation_all": 87.78293950948677,
+      "mean_terminal_rms_all": 0.05705885899129609
+    },
+    "mined_robust_vi": {
+      "n": 10,
+      "successes": 8,
+      "success_rate": 0.8,
+      "wilson_95": [
+        0.49015684672072335,
+        0.9433190520193067
+      ],
+      "median_settling_success_only_s": 2.1500000000000004,
+      "mean_cost_all": 121.13279284052187,
+      "mean_effort_all": 22.52050622086488,
+      "mean_torque_variation_all": 100.45947182199137,
+      "mean_terminal_rms_all": 0.015116785683159462
+    },
+    "min_time_vi": {
+      "n": 10,
+      "successes": 7,
+      "success_rate": 0.7,
+      "wilson_95": [
+        0.39677321997956516,
+        0.892210712513788
+      ],
+      "median_settling_success_only_s": 1.6400000000000001,
+      "mean_cost_all": 233.72479205894496,
+      "mean_effort_all": 29.722888308043593,
+      "mean_torque_variation_all": 118.66228357047177,
+      "mean_terminal_rms_all": 0.30964489861490796
+    }
+  },
+  "local_stabilizer_ablation": {
+    "nominal_vi_no_lqr": {
+      "n": 16,
+      "successes": 15,
+      "success_rate": 0.9375,
+      "wilson_95": [
+        0.7167073163197013,
+        0.9888809426916687
+      ],
+      "median_settling_success_only_s": 1.72,
+      "mean_cost_all": 121.10797933548788,
+      "mean_effort_all": 15.220546875,
+      "mean_torque_variation_all": 102.75,
+      "mean_terminal_rms_all": 0.07291473376137887
+    },
+    "mined_robust_vi_no_lqr": {
+      "n": 16,
+      "successes": 16,
+      "success_rate": 1.0,
+      "wilson_95": [
+        0.8063865817272802,
+        1.0
+      ],
+      "median_settling_success_only_s": 1.6400000000000001,
+      "mean_cost_all": 84.84551835110466,
+      "mean_effort_all": 10.4259375,
+      "mean_torque_variation_all": 95.0859375,
+      "mean_terminal_rms_all": 0.014579436170892898
+    }
+  },
+  "action_timing_nominal_trajectory": {
+    "energy_lqr": {
+      "success": true,
+      "settling_time_s": 2.08,
+      "final_error_rad": 4.805045250577678e-13,
+      "terminal_rms_rad": 4.783745157615228e-12,
+      "effort_nm2_s": 11.608619983822203,
+      "torque_variation_nm": 12.576851327887669,
+      "saturation_fraction": 0.126,
+      "peak_speed_rad_s": 7.727826379155738,
+      "quadratic_cost": 111.64797404355227,
+      "ood_fraction": 0.0,
+      "local_fraction": 0.824,
+      "action_p50_us": 5.3,
+      "action_p95_us": 8.2
+    },
+    "nominal_vi": {
+      "success": true,
+      "settling_time_s": 1.96,
+      "final_error_rad": 3.2374103398069565e-13,
+      "terminal_rms_rad": 3.226192684645375e-12,
+      "effort_nm2_s": 11.38131654269578,
+      "torque_variation_nm": 16.81214823691297,
+      "saturation_fraction": 0.11,
+      "peak_speed_rad_s": 5.544298824209364,
+      "quadratic_cost": 95.33036336465942,
+      "ood_fraction": 0.0,
+      "local_fraction": 0.838,
+      "action_p50_us": 5.5,
+      "action_p95_us": 234.515
+    },
+    "fixed_robust_vi": {
+      "success": true,
+      "settling_time_s": 2.36,
+      "final_error_rad": 1.2532197501968767e-12,
+      "terminal_rms_rad": 1.2480118149351276e-11,
+      "effort_nm2_s": 13.125727095670062,
+      "torque_variation_nm": 9.535555593147748,
+      "saturation_fraction": 0.12,
+      "peak_speed_rad_s": 7.160067154709228,
+      "quadratic_cost": 116.63243375965729,
+      "ood_fraction": 0.0,
+      "local_fraction": 0.798,
+      "action_p50_us": 5.4,
+      "action_p95_us": 896.9999999999997
+    },
+    "mined_robust_vi": {
+      "success": true,
+      "settling_time_s": 2.08,
+      "final_error_rad": 4.920508445138694e-13,
+      "terminal_rms_rad": 4.899093088949576e-12,
+      "effort_nm2_s": 11.392449343877493,
+      "torque_variation_nm": 16.19856553644701,
+      "saturation_fraction": 0.12,
+      "peak_speed_rad_s": 7.709850566280719,
+      "quadratic_cost": 110.1992850786802,
+      "ood_fraction": 0.0,
+      "local_fraction": 0.824,
+      "action_p50_us": 5.3,
+      "action_p95_us": 535.8149999999999
+    },
+    "min_time_vi": {
+      "success": true,
+      "settling_time_s": 1.6400000000000001,
+      "final_error_rad": 4.263256414560601e-14,
+      "terminal_rms_rad": 4.3033355330601157e-13,
+      "effort_nm2_s": 12.846750122869738,
+      "torque_variation_nm": 19.556693061363553,
+      "saturation_fraction": 0.136,
+      "peak_speed_rad_s": 5.928948458106996,
+      "quadratic_cost": 97.4786806023679,
+      "ood_fraction": 0.0,
+      "local_fraction": 0.852,
+      "action_p50_us": 6.0,
+      "action_p95_us": 307.65499999999986
+    }
+  },
+  "selected_demo": {
+    "selection": "post-hoc best rescue, then largest terminal RMS improvement",
+    "scenario": {
+      "name": "holdout-016",
+      "plant": {
+        "mass": 1.4174116899445464,
+        "length": 0.33779546956439627,
+        "damping": 0.25740413969898646,
+        "gravity": 9.81
+      },
+      "initial": [
+        0.47200126821552546,
+        -0.9367475444010678
+      ],
+      "delay_steps": 0,
+      "noise_theta": 0.0,
+      "noise_omega": 0.0,
+      "pulse_torque": 0.0,
+      "pulse_start": 4.0,
+      "pulse_duration": 0.16,
+      "actuator_scale": 1.0,
+      "seed": 20262225
+    }
+  }
+}

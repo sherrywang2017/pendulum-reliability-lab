@@ -1,0 +1,7 @@
+{
+  "successes_of_14": {
+    "uncompensated": 8,
+    "known_delay_predictor": 12
+  },
+  "note": "diagnostic selected after observing 80/120ms failures; no statistical generalization claim"
+}

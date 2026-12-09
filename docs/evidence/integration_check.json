@@ -1,0 +1,166 @@
+{
+  "interpretation": "diagnostic integration refinement; same 20ms control sampling",
+  "classification_changes": 0,
+  "cases": [
+    {
+      "controller": "nominal_vi",
+      "scenario": "holdout-000",
+      "success_4": true,
+      "success_8": true,
+      "terminal_rms_4": 2.872574156368829e-14,
+      "terminal_rms_8": 3.127157529062499e-14
+    },
+    {
+      "controller": "nominal_vi",
+      "scenario": "holdout-010",
+      "success_4": true,
+      "success_8": true,
+      "terminal_rms_4": 1.1555509250803164e-11,
+      "terminal_rms_8": 1.1554401380470003e-11
+    },
+    {
+      "controller": "nominal_vi",
+      "scenario": "holdout-020",
+      "success_4": true,
+      "success_8": true,
+      "terminal_rms_4": 5.799953752952777e-08,
+      "terminal_rms_8": 5.7999495925225336e-08
+    },
+    {
+      "controller": "nominal_vi",
+      "scenario": "holdout-030",
+      "success_4": true,
+      "success_8": true,
+      "terminal_rms_4": 4.67512337709391e-13,
+      "terminal_rms_8": 4.685738646800014e-13
+    },
+    {
+      "controller": "nominal_vi",
+      "scenario": "holdout-040",
+      "success_4": true,
+      "success_8": true,
+      "terminal_rms_4": 7.323043027701528e-13,
+      "terminal_rms_8": 7.319100943938634e-13
+    },
+    {
+      "controller": "nominal_vi",
+      "scenario": "holdout-050",
+      "success_4": true,
+      "success_8": true,
+      "terminal_rms_4": 3.943093260067217e-12,
+      "terminal_rms_8": 3.94449137612679e-12
+    },
+    {
+      "controller": "nominal_vi",
+      "scenario": "holdout-060",
+      "success_4": true,
+      "success_8": true,
+      "terminal_rms_4": 7.527735969555892e-05,
+      "terminal_rms_8": 7.527736822682123e-05
+    },
+    {
+      "controller": "nominal_vi",
+      "scenario": "holdout-070",
+      "success_4": true,
+      "success_8": true,
+      "terminal_rms_4": 5.980346928825452e-13,
+      "terminal_rms_8": 5.977341685016474e-13
+    },
+    {
+      "controller": "nominal_vi",
+      "scenario": "nominal",
+      "success_4": true,
+      "success_8": true,
+      "terminal_rms_4": 3.226192684645375e-12,
+      "terminal_rms_8": 3.225689135309163e-12
+    },
+    {
+      "controller": "nominal_vi",
+      "scenario": "high-speed",
+      "success_4": true,
+      "success_8": true,
+      "terminal_rms_4": 1.5241862404203063e-13,
+      "terminal_rms_8": 1.5215215721420693e-13
+    },
+    {
+      "controller": "mined_robust_vi",
+      "scenario": "holdout-000",
+      "success_4": true,
+      "success_8": true,
+      "terminal_rms_4": 2.1356028009757056e-14,
+      "terminal_rms_8": 2.5275660309737436e-14
+    },
+    {
+      "controller": "mined_robust_vi",
+      "scenario": "holdout-010",
+      "success_4": true,
+      "success_8": true,
+      "terminal_rms_4": 8.92331728048424e-12,
+      "terminal_rms_8": 8.925359012534001e-12
+    },
+    {
+      "controller": "mined_robust_vi",
+      "scenario": "holdout-020",
+      "success_4": true,
+      "success_8": true,
+      "terminal_rms_4": 2.4996246691078857e-09,
+      "terminal_rms_8": 2.499624740192352e-09
+    },
+    {
+      "controller": "mined_robust_vi",
+      "scenario": "holdout-030",
+      "success_4": true,
+      "success_8": true,
+      "terminal_rms_4": 3.874341724242388e-13,
+      "terminal_rms_8": 3.8696430316660617e-13
+    },
+    {
+      "controller": "mined_robust_vi",
+      "scenario": "holdout-040",
+      "success_4": true,
+      "success_8": true,
+      "terminal_rms_4": 4.1360501692083113e-13,
+      "terminal_rms_8": 4.1401213067688545e-13
+    },
+    {
+      "controller": "mined_robust_vi",
+      "scenario": "holdout-050",
+      "success_4": true,
+      "success_8": true,
+      "terminal_rms_4": 2.7750413994835346e-12,
+      "terminal_rms_8": 2.774528921449116e-12
+    },
+    {
+      "controller": "mined_robust_vi",
+      "scenario": "holdout-060",
+      "success_4": true,
+      "success_8": true,
+      "terminal_rms_4": 9.244517942689753e-06,
+      "terminal_rms_8": 9.244518017101509e-06
+    },
+    {
+      "controller": "mined_robust_vi",
+      "scenario": "holdout-070",
+      "success_4": true,
+      "success_8": true,
+      "terminal_rms_4": 5.378265433634724e-13,
+      "terminal_rms_8": 5.375109659924094e-13
+    },
+    {
+      "controller": "mined_robust_vi",
+      "scenario": "nominal",
+      "success_4": true,
+      "success_8": true,
+      "terminal_rms_4": 4.899093088949576e-12,
+      "terminal_rms_8": 4.897759480879964e-12
+    },
+    {
+      "controller": "mined_robust_vi",
+      "scenario": "high-speed",
+      "success_4": true,
+      "success_8": true,
+      "terminal_rms_4": 1.1999255935393624e-13,
+      "terminal_rms_8": 1.2004550324560692e-13
+    }
+  ]
+}
