@@ -123,7 +123,7 @@ docs/                     methods, career framing, committed evidence
 
 Local verification: **18 tests passed; 1 optional Drake comparison skipped** because Drake is unavailable in this Windows environment. The standard editable install, full campaign, saved-policy replay, and offline report interaction were exercised locally. Integration refinement changed **0/20** diagnostic classifications. These checks do not establish global stability.
 
-GitHub Actions definitions are supplied for Python 3.11/3.13 checks and a quick experiment, plus an optional manually triggered Linux Drake parity check. They have **not been executed on GitHub in this delivery**. The Drake check sets physical parameters explicitly and compares derivatives; it does not claim to reproduce the original Drake FVI trajectory.
+GitHub Actions runs the checks and a quick experiment on Python 3.11/3.13; both jobs passed on the initial published commit. An optional manually triggered Linux Drake parity check is supplied but has not been run. The Drake check sets physical parameters explicitly and compares derivatives; it does not claim to reproduce the original Drake FVI trajectory.
 
 ## Scope and next experiments
 
